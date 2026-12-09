@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshay Gupta | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="nav_bar">
+        <div id="nameofweb">
+            <img src="Logo.png" alt="Akshay Gupta logo" height="115px" width="300px">
+        </div>
+        <div class="navbuttons">
+            <div><button class="btn" id="home_btn">Home</button></div>
+            <div><button class="btn" id="skills_btn">Skills</button></div>
+            <div><button class="btn" id="about_btn">About</button></div>
+            <div><button class="btn" id="contact_btn">Contact</button></div>
+            <div><button class="btn" id="admin-login">Admin Login</button></div>
+            <div><button class="btn togglebtn" id="toggle-btn">Toggle Theme</button></div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="intro_section" id="home">
+            <section>
+                <p class="eyebrow">WELCOME TO MY SPACE</p>
+                <span class="intro">
+                    <h1>I'm</h1>
+                    <h1 class="intro_name">Akshay Gupta</h1>
+                </span>
+                <h2>Web Developer & Creative Thinker</h2>
+                <p class="hero-copy">I enjoy turning ideas into clean, useful and engaging digital experiences.</p>
+                <button class="intro_btn" onclick="document.getElementById('contact_section').scrollIntoView({behavior:'smooth'})">Let's Connect <span>↗</span></button>
+            </section>
+            <div class="hero-visual">
+                <div class="hero-orbit"></div>
+                <img src="intro section img.png" alt="Portfolio illustration" height="300px" width="600px">
+                <div class="hero-tag">BUILD · CREATE · LEARN</div>
+            </div>
+        </div>
+
+        <div class="seperation"></div>
+
+        <div class="about_me" id="about_section">
+            <div class="about-visual">
+                <img src="about me img.png" alt="About Akshay" height="450px" width="500px">
+                <div class="about-stamp">A LITTLE<br>ABOUT ME</div>
+            </div>
+            <div>
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h1 class="h_about">About Me<span>.</span></h1>
+                <div class="aboutme_line"></div>
+                <div class="para_about">
+                    Hello! I'm Akshay Gupta, an enthusiastic learner with an interest in technology, programming and web development. I enjoy exploring new ideas and building projects that make everyday tasks simpler.
+                    <br><br>
+                    I believe in learning by doing, improving through practice and staying curious about how things work.
+                    <br><br>
+                    My goal is to keep developing my skills and create meaningful digital experiences through creativity and code.
+                </div>
+            </div>
+        </div>
+
+        <div class="seperation"></div>
+
+        <section class="edu_p" id="education">
+            <p class="eyebrow">MY LEARNING PATH</p>
+            <h1 class="edu_h eduh">Education</h1>
+            <p>Every learning experience is a step towards becoming a better problem-solver and developer.</p>
+            <p>Update this section with your current degree, institute and school details.</p>
+            <div><h1 class="edu_h">Academic Journey</h1></div>
+            <div class="edu_section">
+                <img src="nodes img edu.png" alt="Academic timeline" height="300px" width="200px" class="img_ed">
+                <div class="education-list">
+                    <div>
+                        <h2>Graduation</h2>
+                        <h3>Add your degree and college name</h3>
+                    </div>
+                    <div>
+                        <h2>Higher Secondary</h2>
+                        <h3>Add your school name and passing year</h3>
+                    </div>
+                    <div>
+                        <h2>Secondary Education</h2>
+                        <h3>Add your school name and passing year</h3>
+                    </div>
+                </div>
+                <img src="edu img.png" alt="Learning and education" height="300px" width="450px" class="img_ed2">
+            </div>
+        </section>
+
+        <div class="seperation"></div>
+
+        <section class="technical-section" id="skills">
+            <div class="technical-heading">
+                <p class="eyebrow">WHAT I WORK WITH</p>
+                <h2>My Technical <span>Toolkit</span></h2>
+                <p>A selection of technologies and tools I am learning and using.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">⌘</div>
+                    <h3>HTML5</h3>
+                    <p>Creating well-structured and accessible web page layouts.</p>
+                    <span>FRONTEND</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">✳</div>
+                    <h3>CSS3</h3>
+                    <p>Styling responsive interfaces with thoughtful visual details.</p>
+                    <span>FRONTEND</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">JS</div>
+                    <h3>JavaScript</h3>
+                    <p>Adding interactivity and useful behaviour to websites.</p>
+                    <span>PROGRAMMING</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">C++</div>
+                    <h3>C++</h3>
+                    <p>Practising programming logic and problem-solving concepts.</p>
+                    <span>PROGRAMMING</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">⑂</div>
+                    <h3>Git</h3>
+                    <p>Tracking changes and managing project versions.</p>
+                    <span>VERSION CONTROL</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">GH</div>
+                    <h3>GitHub</h3>
+                    <p>Managing repositories and sharing development work.</p>
+                    <span>COLLABORATION</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">▣</div>
+                    <h3>VS Code</h3>
+                    <p>Writing and organising code in a development environment.</p>
+                    <span>DEVELOPMENT TOOL</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">◇</div>
+                    <h3>UI/UX</h3>
+                    <p>Exploring clear layouts and user-friendly experiences.</p>
+                    <span>DESIGN</span>
+                </div>
+            </div>
+        </section>
+
+        <h3 class="tech_h3"></h3>
+        <div class="seperation"></div>
+
+        <div class="contact_form" id="contact_section">
+            <div class="contact-intro">
+                <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+                <h1>Let's Talk<span>.</span></h1>
+                <p>Have a question or want to connect? Send me a message.</p>
+            </div>
+            <form action="" id="contact-form">
+                <div class="contact-us">
+                    <label for="name_input">Your Name</label>
+                    <input type="text" id="name_input" name="name" placeholder="Enter your name">
+                </div>
+                <div class="contact-us">
+                    <label for="email_input">Email Address</label>
+                    <input type="text" id="email_input" name="email" placeholder="Enter your email">
+                </div>
+                <div class="contact-us">
+                    <label for="msg_input">Message</label>
+                    <input type="text" id="msg_input" name="message" placeholder="Write your message">
+                </div>
+                <div><button class="intro_btn" id="contact-me-submit" type="submit">Send Message <span>↗</span></button></div>
+            </form>
+        </div>
+
+        <div class="seperation"></div>
+
+        <div id="Admin-section">
+            <h1>Admin Login</h1>
+            <p class="admin-note">Sign in to view submitted messages.</p>
+            <form id="admin_section">
+                <div class="detail">
+                    <label for="admin-username">Admin Username</label>
+                    <input type="text" id="admin-username" name="username" placeholder="Enter username">
+                </div>
+                <div class="detail">
+                    <label for="admin-password">Password</label>
+                    <input type="text" id="admin-password" name="password" placeholder="Enter password">
+                </div>
+                <button class="intro_btn" id="admin-submit" type="submit">Login</button>
+            </form>
+        </div>
+
+        <section id="user-responses" style="display:none;">
+            <h2>User Messages</h2>
+            <div id="responses-container"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-about">
+                <h2>Akshay Gupta<span>.</span></h2>
+                <p>Learning, creating and building thoughtful digital experiences through code.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="#home">Home</a>
+                <a href="#about_section">About Me</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+            </div>
+            <div class="footer-links">
+                <h3>Get in touch</h3>
+                <a href="#contact_section">Contact Me</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Akshay Gupta. All Rights Reserved.</p>
+            <p>Designed with purpose · Built with code</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
